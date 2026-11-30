@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "_ts": 1794818627689,
+  "_ts": 1796021458764,
   "data": [
     {
       "id": "w1",
@@ -4509,6 +4509,123 @@
       "priorities": [],
       "insights": [],
       "forecast": {}
+    },
+    {
+      "id": "wmwsw79aj",
+      "date": "2026-11-16",
+      "period": "16–22 ноя",
+      "avgDeal": 28,
+      "sources": [
+        {
+          "name": "Сайт",
+          "leads": 10,
+          "quality": 0,
+          "organic": true
+        },
+        {
+          "name": "Проезжали мимо",
+          "leads": 0,
+          "quality": 0,
+          "organic": true
+        },
+        {
+          "name": "Програматик (Таргетная реклама)",
+          "leads": 0,
+          "quality": 0,
+          "campaignName": "Програматик (Таргетная реклама)"
+        },
+        {
+          "name": "Наружная реклама",
+          "leads": 0,
+          "quality": 0,
+          "campaignName": "Наружная реклама "
+        },
+        {
+          "name": "Авито ",
+          "leads": 0,
+          "quality": 0,
+          "campaignName": "Авито "
+        },
+        {
+          "name": "Циан",
+          "leads": 0,
+          "quality": 0,
+          "campaignName": "ЦИАН"
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "Програматик (Таргетная реклама)",
+          "monthlyBudget": 0,
+          "leads": 0,
+          "impressions": 23982
+        },
+        {
+          "name": "Програматик (SEO)",
+          "monthlyBudget": 185000,
+          "leads": 0,
+          "impressions": 0
+        },
+        {
+          "name": "Авито ",
+          "monthlyBudget": 16000,
+          "leads": 0,
+          "impressions": 43
+        },
+        {
+          "name": "ЦИАН",
+          "monthlyBudget": 16000,
+          "leads": 0,
+          "impressions": 40
+        },
+        {
+          "name": "СММ",
+          "monthlyBudget": 70000,
+          "leads": 0,
+          "impressions": 0
+        },
+        {
+          "name": "Наружная реклама ",
+          "monthlyBudget": 73000,
+          "leads": 0,
+          "impressions": 0
+        }
+      ],
+      "funnel": [
+        {
+          "stage": "Заявка",
+          "count": 10,
+          "days": 0
+        },
+        {
+          "stage": "Квалификация",
+          "count": 0,
+          "days": 0
+        },
+        {
+          "stage": "Показ проведен",
+          "count": 0,
+          "days": 0
+        },
+        {
+          "stage": "Бронь/Резерв",
+          "count": 0,
+          "days": 0
+        },
+        {
+          "stage": "Успешно реализованы",
+          "count": 0,
+          "days": 0
+        }
+      ],
+      "commentary": {
+        "marketSources": []
+      },
+      "kpiTargets": {},
+      "problems": [],
+      "priorities": [],
+      "insights": [],
+      "forecast": {}
     }
   ],
   "campaignBudget": {
@@ -4516,7 +4633,6 @@
     "start": "2026-04-01",
     "end": "2028-12-31"
   },
-  "funnelBaselines": {},
   "bizPlan": {
     "savedAt": "2026-05-28T15:39:30.830Z",
     "startMonth": "2026-05",
