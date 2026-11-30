@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "_ts": 1796021510256,
+  "_ts": 1796027135512,
   "data": [
     {
       "id": "w1",
@@ -4634,24 +4634,15 @@
       "avgDeal": 8,
       "sources": [
         {
-          "name": "Яндекс",
-          "leads": 0,
-          "quality": 0
-        },
-        {
           "name": "Сайт",
-          "leads": 0,
+          "leads": 4,
           "quality": 0
         },
         {
           "name": "Проезжали мимо",
-          "leads": 0,
-          "quality": 0
-        },
-        {
-          "name": "Джейкет (Авито, ЦИАН, ДОМ.КЛИК и пр.)",
-          "leads": 0,
-          "quality": 0
+          "leads": 1,
+          "qualified": 1,
+          "quality": 100
         },
         {
           "name": "Програматик (Таргетная реклама)",
@@ -4662,24 +4653,52 @@
           "name": "Наружная реклама",
           "leads": 0,
           "quality": 0
+        },
+        {
+          "name": "Авито ",
+          "leads": 0,
+          "quality": 0
+        },
+        {
+          "name": "ЦИАН ",
+          "leads": 0,
+          "quality": 0
         }
       ],
       "campaigns": [
         {
-          "name": "Яндекс",
+          "name": "VK (таргет) ",
           "monthlyBudget": 0,
           "leads": 0,
           "impressions": 0
         },
         {
-          "name": "Джейкет (Авито, ЦИАН, ДОМ.КЛИК и пр.)",
-          "monthlyBudget": 0,
+          "name": "Авито ",
+          "monthlyBudget": 17000,
+          "leads": 0,
+          "impressions": 34
+        },
+        {
+          "name": "ЦИАН ",
+          "monthlyBudget": 17000,
+          "leads": 0,
+          "impressions": 93
+        },
+        {
+          "name": "СММ",
+          "monthlyBudget": 70000,
           "leads": 0,
           "impressions": 0
         },
         {
-          "name": "Програматик (Таргетная реклама)",
-          "monthlyBudget": 0,
+          "name": "Наружная реклама ",
+          "monthlyBudget": 73000,
+          "leads": 0,
+          "impressions": 0
+        },
+        {
+          "name": "Програматик (SEO)",
+          "monthlyBudget": 133000,
           "leads": 0,
           "impressions": 0
         }
@@ -4687,7 +4706,7 @@
       "funnel": [
         {
           "stage": "Заявка",
-          "count": 0,
+          "count": 5,
           "days": 0
         },
         {
@@ -4711,11 +4730,14 @@
           "days": 0
         }
       ],
-      "commentary": {},
+      "commentary": {
+        "marketSources": []
+      },
       "kpiTargets": {},
       "problems": [],
       "priorities": [],
-      "insights": []
+      "insights": [],
+      "forecast": {}
     }
   ],
   "campaignBudget": {
