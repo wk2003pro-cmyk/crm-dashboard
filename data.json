@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "_ts": 1796027135512,
+  "_ts": 1796027368197,
   "data": [
     {
       "id": "w1",
@@ -4670,7 +4670,7 @@
           "name": "VK (таргет) ",
           "monthlyBudget": 0,
           "leads": 0,
-          "impressions": 0
+          "impressions": 678
         },
         {
           "name": "Авито ",
