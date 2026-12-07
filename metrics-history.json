@@ -1,6 +1,12 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "weeks": [
+    {
+      "date": "2026-12-07",
+      "indexedPages": 0,
+      "avgPosition": 0,
+      "queryCount": 0
+    },
     {
       "date": "2026-11-30",
       "indexedPages": 0,
