@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "_ts": 1797237738797,
+  "_ts": 1797240098702,
   "data": [
     {
       "id": "w1",
@@ -4768,42 +4768,38 @@
       "id": "wmxn0aqnp",
       "date": "2026-12-07",
       "period": "7–13 дек",
-      "avgDeal": 8,
+      "avgDeal": 28,
       "sources": [
-        {
-          "name": "Яндекс",
-          "leads": 0,
-          "quality": 0
-        },
         {
           "name": "Проезжали мимо",
           "leads": 0,
-          "quality": 0
-        },
-        {
-          "name": "Програматик (Таргетная реклама)",
-          "leads": 0,
-          "quality": 0
+          "quality": 0,
+          "organic": true
         },
         {
           "name": "Наружная реклама",
           "leads": 0,
-          "quality": 0
+          "quality": 0,
+          "campaignName": "Наружная реклама"
         },
         {
           "name": "ЦИАН",
           "leads": 0,
-          "quality": 0
+          "quality": 0,
+          "campaignName": "ЦИАН"
         },
         {
           "name": "Авито",
           "leads": 0,
-          "quality": 0
+          "quality": 0,
+          "campaignName": "Авито"
         },
         {
           "name": "Сайт",
-          "leads": 0,
-          "quality": 0
+          "leads": 3,
+          "qualified": 1,
+          "quality": 33,
+          "organic": true
         }
       ],
       "campaigns": [
@@ -4815,44 +4811,50 @@
         },
         {
           "name": "Авито",
-          "monthlyBudget": 0,
+          "monthlyBudget": 17000,
           "leads": 0,
           "impressions": 0
         },
         {
           "name": "ЦИАН",
-          "monthlyBudget": 0,
+          "monthlyBudget": 17000,
           "leads": 0,
           "impressions": 0
         },
         {
           "name": "СММ",
-          "monthlyBudget": 0,
+          "monthlyBudget": 70000,
           "leads": 0,
           "impressions": 0
         },
         {
           "name": "Наружная реклама",
-          "monthlyBudget": 0,
+          "monthlyBudget": 73000,
           "leads": 0,
           "impressions": 0
         },
         {
           "name": "Програматик (SEO)",
-          "monthlyBudget": 0,
+          "monthlyBudget": 133000,
           "leads": 0,
           "impressions": 0
+        },
+        {
+          "name": "Сайт",
+          "monthlyBudget": 0,
+          "leads": 0,
+          "impressions": 1
         }
       ],
       "funnel": [
         {
           "stage": "Заявка",
-          "count": 0,
+          "count": 3,
           "days": 0
         },
         {
           "stage": "Квалификация",
-          "count": 0,
+          "count": 1,
           "days": 0
         },
         {
