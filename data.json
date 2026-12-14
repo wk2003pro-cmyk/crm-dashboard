@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "_ts": 1797240412526,
+  "_ts": 1797240427444,
   "data": [
     {
       "id": "w1",
@@ -4768,7 +4768,7 @@
       "id": "wmxn2dk0j",
       "date": "2026-11-30",
       "period": "30 ноя – 6 дек",
-      "avgDeal": 8,
+      "avgDeal": 28,
       "sources": [
         {
           "name": "Сайт",
