@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "_ts": 1797236650850,
+  "_ts": 1797237738797,
   "data": [
     {
       "id": "w1",
@@ -4776,17 +4776,7 @@
           "quality": 0
         },
         {
-          "name": "Сайт",
-          "leads": 0,
-          "quality": 0
-        },
-        {
           "name": "Проезжали мимо",
-          "leads": 0,
-          "quality": 0
-        },
-        {
-          "name": "Джейкет (Авито, ЦИАН, ДОМ.КЛИК и пр.)",
           "leads": 0,
           "quality": 0
         },
@@ -4799,23 +4789,56 @@
           "name": "Наружная реклама",
           "leads": 0,
           "quality": 0
+        },
+        {
+          "name": "ЦИАН",
+          "leads": 0,
+          "quality": 0
+        },
+        {
+          "name": "Авито",
+          "leads": 0,
+          "quality": 0
+        },
+        {
+          "name": "Сайт",
+          "leads": 0,
+          "quality": 0
         }
       ],
       "campaigns": [
         {
-          "name": "Яндекс",
+          "name": "VK (таргет)",
           "monthlyBudget": 0,
           "leads": 0,
           "impressions": 0
         },
         {
-          "name": "Джейкет (Авито, ЦИАН, ДОМ.КЛИК и пр.)",
+          "name": "Авито",
           "monthlyBudget": 0,
           "leads": 0,
           "impressions": 0
         },
         {
-          "name": "Програматик (Таргетная реклама)",
+          "name": "ЦИАН",
+          "monthlyBudget": 0,
+          "leads": 0,
+          "impressions": 0
+        },
+        {
+          "name": "СММ",
+          "monthlyBudget": 0,
+          "leads": 0,
+          "impressions": 0
+        },
+        {
+          "name": "Наружная реклама",
+          "monthlyBudget": 0,
+          "leads": 0,
+          "impressions": 0
+        },
+        {
+          "name": "Програматик (SEO)",
           "monthlyBudget": 0,
           "leads": 0,
           "impressions": 0
@@ -4848,11 +4871,14 @@
           "days": 0
         }
       ],
-      "commentary": {},
+      "commentary": {
+        "marketSources": []
+      },
       "kpiTargets": {},
       "problems": [],
       "priorities": [],
-      "insights": []
+      "insights": [],
+      "forecast": {}
     }
   ],
   "campaignBudget": {
