@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "_ts": 1798445298521,
+  "_ts": 1798446246177,
   "data": [
     {
       "id": "w1",
@@ -5141,7 +5141,7 @@
       "sources": [
         {
           "name": "Сайт",
-          "leads": 0,
+          "leads": 1,
           "quality": 0,
           "organic": true
         },
@@ -5211,7 +5211,7 @@
       "funnel": [
         {
           "stage": "Заявка",
-          "count": 0,
+          "count": 1,
           "days": 0
         },
         {
