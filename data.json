@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "_ts": 1797853654272,
+  "_ts": 1798445298521,
   "data": [
     {
       "id": "w1",
@@ -5126,6 +5126,118 @@
             "url": "https://www.kommersant.ru/doc/9188191"
           }
         ]
+      },
+      "kpiTargets": {},
+      "problems": [],
+      "priorities": [],
+      "insights": [],
+      "forecast": {}
+    },
+    {
+      "id": "wmy6zeizk",
+      "date": "2026-12-21",
+      "period": "21–27 дек",
+      "avgDeal": 8,
+      "sources": [
+        {
+          "name": "Сайт",
+          "leads": 0,
+          "quality": 0,
+          "organic": true
+        },
+        {
+          "name": "Проезжали мимо",
+          "leads": 0,
+          "quality": 0,
+          "organic": true
+        },
+        {
+          "name": "Наружная реклама",
+          "leads": 0,
+          "quality": 0,
+          "campaignName": "Наружная реклама "
+        },
+        {
+          "name": "Авито",
+          "leads": 0,
+          "quality": 0,
+          "campaignName": "Авито"
+        },
+        {
+          "name": "ЦИАН",
+          "leads": 0,
+          "quality": 0,
+          "campaignName": "ЦИАН"
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "VK (таргет)",
+          "monthlyBudget": 7000,
+          "leads": 0,
+          "impressions": 0
+        },
+        {
+          "name": "Авито",
+          "monthlyBudget": 17000,
+          "leads": 0,
+          "impressions": 29
+        },
+        {
+          "name": "ЦИАН",
+          "monthlyBudget": 17000,
+          "leads": 0,
+          "impressions": 44
+        },
+        {
+          "name": "СММ",
+          "monthlyBudget": 70000,
+          "leads": 0,
+          "impressions": 0
+        },
+        {
+          "name": "Наружная реклама ",
+          "monthlyBudget": 73000,
+          "leads": 0,
+          "impressions": 0
+        },
+        {
+          "name": "Програматик (SEO)",
+          "monthlyBudget": 133000,
+          "leads": 0,
+          "impressions": 0
+        }
+      ],
+      "funnel": [
+        {
+          "stage": "Заявка",
+          "count": 0,
+          "days": 0
+        },
+        {
+          "stage": "Квалификация",
+          "count": 0,
+          "days": 0
+        },
+        {
+          "stage": "Показ проведен",
+          "count": 0,
+          "days": 0
+        },
+        {
+          "stage": "Бронь/Резерв",
+          "count": 0,
+          "days": 0
+        },
+        {
+          "stage": "Успешно реализованы",
+          "count": 0,
+          "days": 0
+        }
+      ],
+      "commentary": {
+        "focusNote": "Програматик (SEO)",
+        "marketSources": []
       },
       "kpiTargets": {},
       "problems": [],
